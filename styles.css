@@ -43,8 +43,10 @@ p,li,a{overflow-wrap:break-word}
 .nav-row{width:min(1320px,100%);margin-inline:auto;padding-left:max(22px,var(--safe-l));padding-right:max(22px,var(--safe-r));min-height:var(--bar);display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;flex:none;min-height:48px;color:#fff;text-decoration:none}
 .mono-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line-strong);font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:-0.02em;color:#fff;line-height:1}
-.avatar{display:block;flex:none;width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong);box-shadow:0 0 0 3px rgba(255,255,255,0.04)}
-@media (max-width:767px){.topbar .avatar{width:32px;height:32px}}
+.avatar{display:block;flex:none;width:38px;height:38px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,0.24)}
+.brand .avatar{transition:box-shadow .25s var(--ease)}
+.brand:hover .avatar{box-shadow:0 0 0 1px #fff}
+@media (max-width:767px){.topbar .avatar{width:36px;height:36px}}
 .brand-name{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:0.06em;text-transform:uppercase}
 .site-nav{display:none}
 .top-actions{display:flex;align-items:center;margin-left:auto;flex:none}
