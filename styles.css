@@ -1,5 +1,11 @@
 /* Omar Elhoushi. Personal site in the Project THP monochrome style.
    Tokens copied 1:1 from the live THP website (truziqscripting.github.io/thp-website, styles.min.css?v=17). */
+/* Fonts: Clash Display (Fontshare CDN) + Urbanist (Google Fonts CDN), declared here so no extra render-blocking CSS requests. */
+@font-face{font-family:'Clash Display';font-style:normal;font-weight:500;font-display:swap;src:url(https://cdn.fontshare.com/wf/2GQIT54GKQY3JRFTSHS4ARTRNRQISSAA/3CIP5EBHRRHE5FVQU3VFROPUERNDSTDF/JTSL5QESUXATU47LCPUNHZQBDDIWDOSW.woff2) format('woff2')}
+@font-face{font-family:'Clash Display';font-style:normal;font-weight:600;font-display:swap;src:url(https://cdn.fontshare.com/wf/FPDAZ2S6SW4QMSRIIKNNGTPM6VIXYMKO/5HNPQ453FRLIQWV2FNOBUU3FKTDZQVSG/Z3MGHFHX6DCTLQ55LJYRJ5MDCZPMFZU6.woff2) format('woff2')}
+@font-face{font-family:'Clash Display';font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.fontshare.com/wf/BFBSY7LX5W2U2EROCLVVTQP4VS7S4PC3/IIUX4FGTMD2LK2VWD3RVTAS4SSMUN7B5/53RZKGODFYDW3QHTIL7IPOWTBCSUEZK7.woff2) format('woff2')}
+@font-face{font-family:'Urbanist';font-style:normal;font-weight:400 700;font-display:swap;src:url(https://fonts.gstatic.com/s/urbanist/v18/L0x-DF02iFML4hGCyMqrbS10ig.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Urbanist';font-style:normal;font-weight:400 700;font-display:swap;src:url(https://fonts.gstatic.com/s/urbanist/v18/L0x-DF02iFML4hGCyMqlbS0.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --bg:#000000;
   --elev:#0B0B0C;
@@ -29,6 +35,8 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip;backgr
 html,body{margin:0;background:#000;color:var(--text);font:17px/1.5 var(--body);-webkit-font-smoothing:antialiased}
 body{min-height:100dvh;overflow-x:clip;background:radial-gradient(70% 42% at 50% -8%, rgba(255,255,255,0.055), transparent 58%),#000}
 img,svg{max-width:100%;height:auto}
+picture{display:contents}
+picture source{display:none}
 a{color:inherit;-webkit-tap-highlight-color:transparent}
 p,li,a{overflow-wrap:break-word}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
